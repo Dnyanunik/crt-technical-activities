@@ -1,0 +1,22 @@
+//Reverse a String 
+
+import java.util.*;
+
+class ReverseString{
+public static void  main(String args[]){
+  StringBuffer str=new StringBuffer();
+  System.out.println("Enter a String");
+  str=nextLine();
+  
+  //reverse String
+  for(int i=0;i<str.length();i++){
+   String temp=str(i);
+   str(i)=str(str.length-i-1);
+   str(str.length-i-1)=temp;
+   
+  }  
+  
+  
+}
+
+}

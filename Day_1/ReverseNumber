@@ -1,0 +1,12 @@
+//reverse number 1
+
+class ReverseNumber {
+    public static void main(String[] args) 
+    {
+        //Reverse 3 digit number without using loop
+        String input = "123";
+String reversed = new StringBuilder(input).reverse().toString();
+System.out.println(Integer.parseInt(reversed));
+
+    }
+}
